@@ -4,6 +4,7 @@ For coding agents asked to connect EasyWeek to an AI client.
 
 - Server URL: `https://mcp.easyweek.io/mcp` (Streamable HTTP). Sign-in is OAuth with the user's EasyWeek account; there is no API key. Never ask the user for a password or a token.
 - Claude Code: `claude mcp add --transport http easyweek https://mcp.easyweek.io/mcp`, then `/mcp` in a session to sign in. Add `--scope user` to have it in every project.
+- Gemini CLI: `gemini extensions install https://github.com/easyweek/easyweek-mcp`, then `/mcp auth easyweek` to sign in.
 - Cursor: add `{"mcpServers": {"easyweek": {"url": "https://mcp.easyweek.io/mcp"}}}` to `~/.cursor/mcp.json` or `.cursor/mcp.json`.
 - VS Code: add `{"servers": {"easyweek": {"type": "http", "url": "https://mcp.easyweek.io/mcp"}}}` to `.vscode/mcp.json`.
 - claude.ai and ChatGPT are set up in their web settings by the user; give the steps from README.md.

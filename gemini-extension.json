@@ -1,0 +1,10 @@
+{
+  "name": "easyweek",
+  "version": "1.0.0",
+  "description": "Run your EasyWeek booking business from Gemini CLI: bookings, free slots, clients, services, staff hours and point-of-sale orders.",
+  "mcpServers": {
+    "easyweek": {
+      "httpUrl": "https://mcp.easyweek.io/mcp"
+    }
+  }
+}

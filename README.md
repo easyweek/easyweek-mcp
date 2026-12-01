@@ -42,6 +42,14 @@ claude mcp add --transport http easyweek https://mcp.easyweek.io/mcp
 
 Then run `/mcp` in a session and sign in with your EasyWeek account.
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/easyweek/easyweek-mcp
+```
+
+Then run `/mcp auth easyweek` and sign in with your EasyWeek account.
+
 ### ChatGPT
 
 Open [EasyWeek in the ChatGPT plugins directory](https://chatgpt.com/plugins/plugin_asdk_app_6ad88fc0daac8191a04583b8fe8c3063), install it and sign in with your EasyWeek account.
