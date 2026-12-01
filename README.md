@@ -1,5 +1,7 @@
 # EasyWeek MCP server: run your booking business from Claude, ChatGPT and Cursor
 
+[![EasyWeek Business MCP connector](https://glama.ai/mcp/connectors/io.easyweek/business/badges/score.svg)](https://glama.ai/mcp/connectors/io.easyweek/business)
+
 [EasyWeek](https://easyweek.io/business) is online booking and business management software for service businesses. Its MCP server connects your EasyWeek account to AI assistants, so you can ask in plain words: "show today's bookings", "book Anna for a haircut tomorrow at 14:00", "when is the next free slot for colouring?".
 
 ```
@@ -11,13 +13,14 @@ https://mcp.easyweek.io/mcp
 - **Full list of tools:** [mcp.easyweek.io/en/docs](https://mcp.easyweek.io/en/docs)
 - **Product page:** [easyweek.io/business/mcp](https://easyweek.io/business/mcp)
 - **Official MCP Registry:** `io.easyweek/business`
+- **In ChatGPT:** [EasyWeek in the ChatGPT plugins directory](https://chatgpt.com/plugins/plugin_asdk_app_6ad88fc0daac8191a04583b8fe8c3063)
 
 There are two EasyWeek servers:
 
 | Server | For whom | What it does |
 | --- | --- | --- |
 | **EasyWeek Business** `https://mcp.easyweek.io/mcp` | Business owners and staff | Manages bookings, clients, services, staff, schedules, sales and reminders of your business |
-| **EasyWeek Booking** | People who want to book | Finds a salon, barber or studio, shows its free time and gives the booking link. Listed in the Claude connectors directory and the ChatGPT apps directory. Registry: `io.easyweek/booking` |
+| **EasyWeek Booking** | People who want to book | Finds a salon, barber or studio, shows its free time and gives the booking link. Add it from the [Claude connectors directory](https://claude.ai/directory/easyweek-booking) or the [ChatGPT plugins directory](https://chatgpt.com/plugins/plugin_asdk_app_6ac798b2e89c819196f906c5e35cd66c). Registry: `io.easyweek/booking` |
 
 ## Connect EasyWeek Business
 
@@ -41,7 +44,9 @@ Then run `/mcp` in a session and sign in with your EasyWeek account.
 
 ### ChatGPT
 
-Add a custom MCP server with the URL `https://mcp.easyweek.io/mcp` and OAuth sign-in. Where the setting lives depends on your plan: [OpenAI help](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt).
+Open [EasyWeek in the ChatGPT plugins directory](https://chatgpt.com/plugins/plugin_asdk_app_6ad88fc0daac8191a04583b8fe8c3063), install it and sign in with your EasyWeek account.
+
+You can also add a custom MCP server with the URL `https://mcp.easyweek.io/mcp` and OAuth sign-in. Where the setting lives depends on your plan: [OpenAI help](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt).
 
 ### Cursor
 
@@ -131,6 +136,16 @@ Every tool and its description: [mcp.easyweek.io/en/docs](https://mcp.easyweek.i
 - The server sees only the EasyWeek business you allowed when you signed in. You can work in several of your businesses under one connection.
 - Tokens go to the EasyWeek API; the MCP server does not store them.
 - EasyWeek GmbH is a German company with servers in Germany. Privacy: [easyweek.io/business/privacy](https://easyweek.io/business/privacy).
+
+## Find EasyWeek in AI directories
+
+| Directory | EasyWeek Business | EasyWeek Booking |
+| --- | --- | --- |
+| ChatGPT plugins | [EasyWeek](https://chatgpt.com/plugins/plugin_asdk_app_6ad88fc0daac8191a04583b8fe8c3063) | [EasyWeek Booking](https://chatgpt.com/plugins/plugin_asdk_app_6ac798b2e89c819196f906c5e35cd66c) |
+| Claude connectors | | [EasyWeek Booking](https://claude.ai/directory/easyweek-booking) |
+| Official MCP Registry | [`io.easyweek/business`](https://registry.modelcontextprotocol.io/v0/servers?search=io.easyweek/business) | [`io.easyweek/booking`](https://registry.modelcontextprotocol.io/v0/servers?search=io.easyweek/booking) |
+| Glama | [EasyWeek Business](https://glama.ai/mcp/connectors/io.easyweek/business) | [EasyWeek Booking](https://glama.ai/mcp/connectors/io.easyweek/booking) |
+| MCP.so | [EasyWeek Business](https://mcp.so/servers/easyweek-mcp) | |
 
 ## About EasyWeek
 

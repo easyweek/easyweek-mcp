@@ -9,4 +9,4 @@ For coding agents asked to connect EasyWeek to an AI client.
 - claude.ai and ChatGPT are set up in their web settings by the user; give the steps from README.md.
 - Do not merge an existing `mcp.json` away: add the `easyweek` entry next to the servers that are already there.
 - After connecting, check with a read-only request such as "show today's bookings in EasyWeek".
-- The consumer server EasyWeek Booking (find a venue, see free time) is added from the connectors directory of Claude or the apps directory of ChatGPT, not by URL.
+- The consumer server EasyWeek Booking (find a venue, see free time) is added from the connectors directory of Claude or the plugins directory of ChatGPT, not by URL.
