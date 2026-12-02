@@ -154,6 +154,7 @@ Every tool and its description: [mcp.easyweek.io/en/docs](https://mcp.easyweek.i
 | Official MCP Registry | [`io.easyweek/business`](https://registry.modelcontextprotocol.io/v0/servers?search=io.easyweek/business) | [`io.easyweek/booking`](https://registry.modelcontextprotocol.io/v0/servers?search=io.easyweek/booking) |
 | Glama | [EasyWeek Business](https://glama.ai/mcp/connectors/io.easyweek/business) | [EasyWeek Booking](https://glama.ai/mcp/connectors/io.easyweek/booking) |
 | MCP.so | [EasyWeek Business](https://mcp.so/servers/easyweek-mcp) | |
+| mcpservers.org | [EasyWeek Business](https://mcpservers.org/servers/easyweek/easyweek-mcp) | |
 
 ## About EasyWeek
 
